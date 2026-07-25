@@ -1,0 +1,9 @@
+# Ignore environment variables
+backend/.env
+
+# Ignore dependencies
+backend/node_modules/
+frontend/frontend/node_modules/
+
+# Logs
+*.log
