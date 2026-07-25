@@ -75,7 +75,7 @@ StudentManagementSystem
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/StudentManagementSystem.git
+git clone https://github.com/SadhanaM007/StudentManagementSystem.git
 ```
 
 ### Backend Setup
